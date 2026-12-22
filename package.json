@@ -8,8 +8,8 @@
   },
   "jest": {
     "collectCoverageFrom": [
-      "weapons.js",
-      "players.js",
+      "weapons/*.js",
+      "players/*.js",
       "game.js"
     ],
     "coverageThreshold": {

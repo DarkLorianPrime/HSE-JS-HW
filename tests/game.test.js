@@ -1,5 +1,5 @@
-const { Warrior, Archer, Mage } = require('./players');
-const { play } = require('./game');
+const { Warrior, Archer, Mage } = require('../players');
+const { play } = require('../game');
 
 beforeEach(() => {
   jest.spyOn(Math, 'random').mockReturnValue(0.4);

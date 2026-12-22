@@ -8,7 +8,7 @@ const {
   LongBow,
   Axe,
   StormStaff
-} = require('./weapons');
+} = require('../weapons');
 
 describe('Оружие', () => {
   test('сохраняет начальные характеристики и ограничивает износ нулём', () => {
